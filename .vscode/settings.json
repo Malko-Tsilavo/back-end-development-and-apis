@@ -25,13 +25,13 @@
     "build-a-personal-profile-app": true,
     "build-a-submission-form": true,
     "build-a-data-sanitizer": true,
-    "build-a-weather-service-api": false,
+    "**/build-a-weather-service-api": true,
     "build-a-bank-api": true,
     "build-a-resource-monitor": true,
-    "build-a-chat-app": true,
+    "**/build-a-chat-app": false,
     "build-jwt-protected-routes": true
   },
-  "chat.disableAIFeatures": true,
+  "chat.disableAIFeatures": false,
   "files.autoSave": "off",
   "freecodecamp-courses.autoStart": false,
   "freecodecamp-courses.prepare": "touch $(pwd)/.logs/.freecodecamp-os-lockfile",
@@ -42,7 +42,7 @@
       "open": true,
       "showLoader": true,
       "timeout": 4000,
-      "url": "https://probable-tribble-wrrpxvvj7qx63gg4r-8080.app.github.dev"
+      "url": "http://localhost:8080"
     }
   ],
   "terminal.integrated.defaultProfile.linux": "bash",
