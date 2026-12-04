@@ -39,7 +39,7 @@
     "blockingTests": null,
     "breakOnFailure": null,
     "numberOfLessons": 45,
-    "completedDate": 1795420551780
+    "completedDate": 1796406164289
   },
   {
     "id": 3,
@@ -122,7 +122,8 @@
     "isResetEnabled": false,
     "blockingTests": true,
     "breakOnFailure": true,
-    "numberOfLessons": 1
+    "numberOfLessons": 1,
+    "completedDate": 1796406359017
   },
   {
     "id": 9,
